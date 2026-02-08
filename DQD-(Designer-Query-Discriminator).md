@@ -4,6 +4,9 @@
 
 **System Origins Analysis**: The systematic investigation of how systems came to exist, whether through natural emergence, conscious design, or hybrid processes, essential for understanding system authenticity and appropriate intervention strategies.
 
+![alt](https://thekosmosinstitute.org/kframe_imgs/DQD_Diagram.png)
+_(DQD Diagram)_
+
 ## The Three DQD Dimensions
 * **Designer Traceability (DT)**: Quantifies how much of the system was externally imposed versus emergently developed. Formula: DT = (Designed Rules + External Constraints) / Total System Features. Enhanced formula with consciousness: DT = 0.25 × Bio-consciousness + 0.75 × Documented design
 * **Graduated Authenticity (GA)**: Measures the degree to which the system generates regenerative versus extractive outcomes across multiple domains (environmental, social, economic). Evaluates whether the system’s effects align with natural principles of mutual benefit and ecological enhancement.
