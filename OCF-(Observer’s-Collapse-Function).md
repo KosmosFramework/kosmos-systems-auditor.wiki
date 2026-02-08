@@ -1,6 +1,6 @@
-# OCF (Observer’s Collapse Function)
+# **OCF (Observer’s Collapse Function)**
 
-## Core OCF Concept
+## **Core OCF Concept**
 **Observer’s Collapse Function (OCF)**: A framework for predicting system fragility through belief dependency. OCF addresses which systems exist independently of human belief and which collapse when people stop believing in them. While photosynthesis continues regardless of opinions, currencies, corporations, and governments exist only as long as observers maintain belief in their reality and value.
 
 **Belief-Dependent Systems**: Systems whose persistence requires recursive belief from at least one conscious observer. These systems exist through a mechanism of engagement (observers interpret as “real”), recursion (system reinforces existence through observer behavior), and potential collapse (withdrawal of belief disintegrates the system).
@@ -10,7 +10,7 @@
 ![alt](https://thekosmosinstitute.org/kframe_imgs/OCF_Diagram.png)
 _(OCF Diagram)_
 
-### OCF Analysis Terms
+### **OCF Analysis Terms**
 **Natural Systems**: (OCF ≈ 0.0-0.2) Systems that function independently of human consciousness through physical, chemical, or biological laws. Examples: Forest ecosystems, plate tectonics, immune systems.
 
 **Unnatural Systems**: (OCF ≈ 0.4-1.0) Systems that exist only through collective belief and would collapse if observers withdrew support. Examples: Fiat currencies, social media platforms, corporate hierarchies.
@@ -19,7 +19,7 @@ _(OCF Diagram)_
 
 **Collapse Prediction**: The use of OCF analysis to forecast system failures based on patterns of belief withdrawal, observer disengagement, and psychological dependency vulnerabilities.
 
-## Neurobiological Foundations
+## **Neurobiological Foundations**
 
 ![alt](https://thekosmosinstitute.org/kframe_imgs/OCF_Belief_decay.png)
 _(Belief Decay Diagram)_
@@ -30,7 +30,7 @@ _(Belief Decay Diagram)_
 
 **Anterior Cingulate Cortex (ACC)**: Brain region that detects belief-reality conflicts, important for understanding how contradictions between belief and experience can trigger system collapse.
 
-## OCF Applications
+## **OCF Applications**
 **Belief System Resilience**: Analysis of which belief-dependent systems serve important social functions versus those that exploit belief for extractive purposes.
 
 **Collapse Risk Assessment**: Integration of OCF vulnerabilities with structural (7ES), ethical (FDP), and authenticity (DQD) analyses to predict comprehensive system failure probabilities.
