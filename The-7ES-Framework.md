@@ -3,6 +3,7 @@ The 7ES Framework provides the structural foundation—recursive, fractal analys
 
 ## **Core System Definition**
 A **System** is an organized arrangement of components exhibiting input acquisition, output generation, internal processing, behavioral constraints, state information flow, boundary mediation, and environmental context. A system is distinguished from random collections of objects by the presence of all seven fundamental elements working in coordination to create emergent properties and behaviors.
+![alt](https://thekosmosinstitute.org/kframe_imgs/7ES_Framework_Diagram.png)
 
 ## **The Seven Universal Elements**
 **Input**: Resources, signals, energy, or information that enter a system from its environment, initiating or modifying internal processes. Inputs provide the raw materials or stimuli that enable system function. In biological systems, inputs include nutrients and oxygen. In economic systems, inputs comprise capital, labor, and raw materials. In quantum field systems, inputs consist of particles and energy states entering interaction domains.
