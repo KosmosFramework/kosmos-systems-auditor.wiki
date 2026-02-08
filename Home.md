@@ -6,7 +6,7 @@ A comprehensive methodology for systems transformation that integrates the 7ES F
 ![alt](https://thekosmosinstitute.org/kframe_imgs/KOSMOS_Framework_Diagram.png)
 _(KOSMOS framework Diagram)_
 
-**KOSMOS Diagnostic Toolkit**
+## **KOSMOS Diagnostic Toolkit**
 The complete analytical framework combining:
 * **[7ES](https://github.com/KosmosFramework/kosmos-systems-auditor/wiki/1-%E2%80%90-The-7ES-Framework)** (Structure): What are the system elements and relationships?
 * **[FDP](https://github.com/KosmosFramework/kosmos-systems-auditor/wiki/2-%E2%80%90-FDP-(Fundamental-Design-Principles))** (Ethics): How well does the system align with natural principles?
@@ -19,6 +19,3 @@ The complete analytical framework combining:
 * High OCF + Structural Vulnerability = Imminent collapse risk
 * High OCF + Low FDP + High DQD = “Triple threat” maximum instability
 * Low OCF + High FDP + Low DQD = Maximum resilience configuration
-
-![alt](Biomimetic_Repair_Diagram.png)
-_(Biomimetic Repair Diagram) _
