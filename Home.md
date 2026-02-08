@@ -1,6 +1,6 @@
 Welcome to the kosmos-systems-auditor wiki!
 
-**KOSMOS Framework**
+# **KOSMOS Framework**
 A comprehensive methodology for systems transformation that integrates the 7ES Framework with regenerative economics principles. The KOSMOS Framework provides the analytical tools and practical approaches for creating systems that enhance rather than degrade their environment, and provide the repair protocols to re-align existing systems with nature’s natural design logic.
 
 ![alt](https://thekosmosinstitute.org/kframe_imgs/KOSMOS_Framework_Diagram.png)
@@ -8,10 +8,10 @@ _(KOSMOS framework Diagram)_
 
 **KOSMOS Diagnostic Toolkit**
 The complete analytical framework combining:
-* **7ES** (Structure): What are the system elements and relationships?
-* **FDP** (Ethics): How well does the system align with natural principles?
-* **DQD** (Authenticity): Is the system naturally emergent or artificially constructed?
-* **OCF** (Stability): How vulnerable is the system to belief withdrawal?
+* **[7ES](https://github.com/KosmosFramework/kosmos-systems-auditor/wiki/The-7ES-Framework)** (Structure): What are the system elements and relationships?
+* **[FDP](https://github.com/KosmosFramework/kosmos-systems-auditor/wiki/FDP-(Fundamental-Design-Principles))** (Ethics): How well does the system align with natural principles?
+* **[DQD](https://github.com/KosmosFramework/kosmos-systems-auditor/wiki/DQD-(Designer-Query-Discriminator))** (Authenticity): Is the system naturally emergent or artificially constructed?
+* **[text](https://github.com/KosmosFramework/kosmos-systems-auditor/wiki/OCF-(Observer%E2%80%99s-Collapse-Function))** (Stability): How vulnerable is the system to belief withdrawal?
 
 **Consciousness-Weighted Analysis**: Analytical approaches that account for different types of consciousness (none, biological, artificial, hybrid) when calculating system metrics, particularly important for accurate DQD and OCF assessments.
 
