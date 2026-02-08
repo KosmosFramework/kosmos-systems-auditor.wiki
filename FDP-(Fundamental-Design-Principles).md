@@ -1,9 +1,8 @@
-**Introduction to FDPs**
+# **Introduction to FDPs**
+
 **Fundamental Design Principles** (FDPs): Eight quantitative metrics (0-10 scores) that translate 3.8 billion years of evolutionary intelligence into measurable ethical principles for evaluating how well human systems align with nature’s proven design logic. Unlike abstract sustainability frameworks, FDPs provide biomimetic benchmarks for system ethics and sustainability.
 
-**Biomimetic System Ethics**: The application of natural system principles to evaluate and design human systems, grounding ethical assessments in evolutionary intelligence and biological realities rather than abstract theoretical frameworks.
-
-**The Eight FDPs**
+## **The Eight FDPs**
 **FDP 1:** Symbiotic Purpose (SP) The system’s outputs must create mutual benefit for all participants, not extract value for a privileged few. Natural benchmark: Bee pollination (flourishing for both insects and plants). Formula: SP = 10 × (Stakeholders Benefiting / Total Stakeholders Affected)
 
 **FDP 2:** Adaptive Resilience (AR) Capacity to self-correct when stressed, without requiring external enforcement. Natural benchmark: Forests adapting to fire cycles. Formula: AR = 10 × (Self-Correcting Mechanisms / Total Regulatory Mechanisms)
@@ -20,10 +19,12 @@
 
 **FDP 8:** Intellectual Honesty (IH) Acknowledges limitations, trade-offs, and unintended consequences. Natural benchmark: Evolution’s “failures” (extinct species as feedback). Formula: IH = 10 × (Acknowledged Limitations / Total System Limitations)
 
-**FDP Analysis Terms**
+### **FDP Analysis Terms**
+**Biomimetic System Ethics**: The application of natural system principles to evaluate and design human systems, grounding ethical assessments in evolutionary intelligence and biological realities rather than abstract theoretical frameworks.
+
 **Biomimetic Repair Protocols**: Systematic processes for transforming extractive systems into regenerative ones by applying natural system templates to human system contexts.
 
-**System Classification (FDP)**
+****System Classification (FDP)****
 * **Natural Systems**: Average FDP ≥ 8.0 (anti-fragile, highly aligned with natural principles)
 * **Hybrid Systems**: Average FDP 5.0-7.9 (resilient, partially aligned)
 * **Unnatural Systems**: Average FDP 0.0-4.9 (collapse-prone, poorly aligned)
