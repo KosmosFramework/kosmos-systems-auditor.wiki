@@ -3,6 +3,7 @@ The 7ES Framework provides the structural foundation—recursive, fractal analys
 
 ## **Core System Definition**
 A **System** is an organized arrangement of components exhibiting input acquisition, output generation, internal processing, behavioral constraints, state information flow, boundary mediation, and environmental context. A system is distinguished from random collections of objects by the presence of all seven fundamental elements working in coordination to create emergent properties and behaviors.
+
 ![alt](https://thekosmosinstitute.org/kframe_imgs/7ES_Framework_Diagram.png)
 
 ## **The Seven Universal Elements**
