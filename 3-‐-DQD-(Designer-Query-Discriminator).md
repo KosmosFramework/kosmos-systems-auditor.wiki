@@ -23,3 +23,6 @@ _(DQD Diagram)_
 * **Authenticity Assessment**: Evaluation of design authenticity indicators including emergence vs. imposition, local adaptation, stakeholder participation, and biomimetic elements.
 * **Naturalization Strategy**: Systematic approaches for reducing DQD scores by making over-designed systems more emergent and self-organizing, often using natural system templates.
 * **Bio-Natural System Templates**: Examples of biological systems (beaver dams, ant colonies, coral reefs, termite mounds) that provide models for creating regenerative artificial systems with low DQD scores.
+
+![alt](https://thekosmosinstitute.org/kframe_imgs/Biomimetic_Repair_Diagram.png)
+_(Biomimetic Repair Diagram)_
