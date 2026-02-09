@@ -88,7 +88,7 @@ Modern civilization operates by forcing humans to maintain contradictory beliefs
 **Repair Protocols**: Biomimetic templates offer specific interventions based on patterns that have actually worked over geological time scales, not human theories about institutional design.
 
 ## **Cultural Vindication Through Physics**
-**Indigenous Knowledge Validation**: The framework mathematically proves that traditional cultures were thermodynamically superior to modern systems. This isn't moral preference—it's empirical measurement.
+**Indigenous Knowledge Validation**: The framework mathematically proves that [traditional cultures]((https://kosmosframework.substack.com/p/forward-compatible-with-reality-how)) were thermodynamically superior to modern systems. This isn't moral preference—it's empirical measurement.
 
 **Colonial Extraction Exposed**: European colonialism consistently replaced high-FDP traditional systems with low-FDP extractive systems. The framework quantifies this civilizational regression.
 
