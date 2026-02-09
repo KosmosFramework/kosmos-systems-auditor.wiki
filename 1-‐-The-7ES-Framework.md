@@ -5,6 +5,7 @@ The 7ES Framework provides the structural foundation—recursive, fractal analys
 A **System** is an organized arrangement of components exhibiting input acquisition, output generation, internal processing, behavioral constraints, state information flow, boundary mediation, and environmental context. A system is distinguished from random collections of objects by the presence of all seven fundamental elements working in coordination to create emergent properties and behaviors.
 
 ![alt](https://thekosmosinstitute.org/kframe_imgs/7ES_Framework_Diagram.png)
+_(7ES Diagram)_
 
 ## **The Seven Universal Elements**
 **Input**: Resources, signals, energy, or information that enter a system from its environment, initiating or modifying internal processes. Inputs provide the raw materials or stimuli that enable system function. In biological systems, inputs include nutrients and oxygen. In economic systems, inputs comprise capital, labor, and raw materials. In quantum field systems, inputs consist of particles and energy states entering interaction domains.
@@ -33,3 +34,4 @@ A **System** is an organized arrangement of components exhibiting input acquisit
 **Recursive Property**: The principle that each element within a system can be analyzed as a complete 7ES system in its own right. This enables continuous auditability across scales, from quantum fields to cosmic structures, and provides a mechanism for understanding how micro-level changes affect macro-level behaviors.
 
 **Systems Grammar**: The 7ES Framework’s function as a universal analytical language that enables precise communication about system structure and behavior across disciplines, similar to how grammatical rules enable communication across different topics.
+
